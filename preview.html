@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio Augmentation Demo — Waveform and Playback</title>
+  <style>
+    :root { color-scheme: light; font-family: ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:#17243a; background:#f3f6fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:40px 18px; }
+    main { max-width:1050px; margin:0 auto; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.1em; color:#66778d; font-weight:700; font-size:12px; }
+    h1 { font-size:clamp(26px,4vw,42px); letter-spacing:-.04em; margin:8px 0 12px; }
+    p { color:#53627a; line-height:1.6; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:20px; margin-top:28px; }
+    .card { background:white; border:1px solid #e0e6ee; border-radius:16px; padding:24px; box-shadow:0 5px 22px #16304c0b; }
+    .card h2 { margin:0 0 4px; font-size:20px; }
+    .card small { color:#677790; }
+    .card img { display:block; width:100%; height:auto; margin:16px 0; border:1px solid #edf1f5; border-radius:8px; }
+    audio { width:100%; }
+    a { color:#0a5b91; }
+    footer { padding-top:20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Audiomentations · Example only</div>
+    <h1>Hear the difference</h1>
+    <p>Compare the same generated speech clip before and after the addition of Gaussian noise. Play either recording while inspecting the waveform.</p>
+    <div class="cards">
+      <section class="card">
+        <h2>Original audio</h2>
+        <small>Mono speech · 16 kHz · ~6.84 s</small>
+        <img src="assets/original_waveform.png" alt="Waveform of the original audio">
+        <audio controls preload="metadata">
+          <source src="assets/original.wav" type="audio/wav">
+          Your browser does not support the audio player.
+        </audio>
+        <p><a href="assets/original.wav">Open WAV file</a></p>
+      </section>
+      <section class="card">
+        <h2>After Gaussian noise</h2>
+        <small>Gaussian noise · amplitude 0.010</small>
+        <img src="assets/augmented_waveform.png" alt="Waveform of the augmented audio">
+        <audio controls preload="metadata">
+          <source src="assets/augmented.wav" type="audio/wav">
+          Your browser does not support the audio player.
+        </audio>
+        <p><a href="assets/augmented.wav">Open WAV file</a></p>
+      </section>
+    </div>
+    <footer><p>This HTML page can be hosted with GitHub Pages. Ordinary GitHub README rendering does not support inline HTML audio controls. <a href="README.md">View the README source</a>.</p></footer>
+  </main>
+</body>
+</html>
