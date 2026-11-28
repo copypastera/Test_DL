@@ -10,14 +10,23 @@ A small, reproducible listening example inspired by [Audiomentations](https://gi
 | :--- | :--- |
 | ![Waveform of the original audio](assets/original_waveform.png) | ![Waveform after adding Gaussian noise](assets/augmented_waveform.png) |
 | 🎧 **[Listen to original WAV](assets/original.wav)** | 🎧 **[Listen to augmented WAV](assets/augmented.wav)** |
-| ▶ **[Play original MP4](assets/original_with_waveform.mp4)** | ▶ **[Play augmented MP4](assets/augmented_with_waveform.mp4)** |
+
+### Original audio
+
+https://github.com/user-attachments/assets/edded4ae-66df-4c8d-8559-31aec63b8538
+
+### Augmented audio — Gaussian noise
+
+https://github.com/user-attachments/assets/7bfe18c7-ac34-4a37-a259-b080f34b7ab0
+
+Press **Play**, then enable sound with the speaker control on either video to hear the audio while viewing its waveform.
 
 **What to notice:** The augmented recording contains a soft hiss from Gaussian noise, including in the quiet intervals. The overall speech content and timing remain unchanged. Both clips use a mono, 16 kHz signal and have the same duration (approximately 6.84 seconds).
 
 ### Why offer both WAV and MP4?
 
 - **WAV** preserves the uncompressed audio and can be used in experiments. A Markdown link opens the file, but GitHub's README does **not** display an inline `<audio>` player.
-- **MP4** packages the same audio with a static waveform image. You can open the video file to listen while viewing the waveform. To embed a video *inside* a GitHub README, upload it through GitHub's supported video-attachment workflow and use the resulting asset URL on its own line; linking a committed MP4 file does not itself create an inline video player.
+- **MP4** packages the audio with a static waveform image. The videos above are uploaded as GitHub attachments so you can play them directly in this README. Copies are also available in `assets/` for local playback.
 - **PNG** waveform images display inline in a GitHub README using normal Markdown image syntax.
 
 For a page with actual **Play / Pause controls next to each waveform**, use [preview.html](preview.html) as a local webpage or publish it using GitHub Pages. GitHub's repository view of an HTML file is not the same as hosting it on GitHub Pages.
