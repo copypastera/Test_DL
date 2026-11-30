@@ -13,20 +13,20 @@ A small, reproducible listening example inspired by [Audiomentations](https://gi
 
 ### Original audio
 
-https://github.com/user-attachments/assets/edded4ae-66df-4c8d-8559-31aec63b8538
+https://github.com/user-attachments/assets/b2d9e1d0-a426-48db-9f66-2b32f2cd1c4b
 
 ### Augmented audio — Gaussian noise
 
-https://github.com/user-attachments/assets/7bfe18c7-ac34-4a37-a259-b080f34b7ab0
+https://github.com/user-attachments/assets/0db3ed69-9442-4d6f-b81c-e52f52d0877e
 
-Press **Play**, then enable sound with the speaker control on either video to hear the audio while viewing its waveform.
+Press **Play**, then enable sound with the speaker control. The blue playhead sweeps across the waveform in sync with the audio; the shaded area marks the elapsed portion. The cursor and timer follow the video when you pause or seek.
 
 **What to notice:** The augmented recording contains a soft hiss from Gaussian noise, including in the quiet intervals. The overall speech content and timing remain unchanged. Both clips use a mono, 16 kHz signal and have the same duration (approximately 6.84 seconds).
 
 ### Why offer both WAV and MP4?
 
 - **WAV** preserves the uncompressed audio and can be used in experiments. A Markdown link opens the file, but GitHub's README does **not** display an inline `<audio>` player.
-- **MP4** packages the audio with a static waveform image. The videos above are uploaded as GitHub attachments so you can play them directly in this README. Copies are also available in `assets/` for local playback.
+- **MP4** packages the audio with an animated waveform playhead and elapsed-time display. The videos above are uploaded as GitHub attachments so you can play them directly in this README. Copies are also available in `assets/` for local playback.
 - **PNG** waveform images display inline in a GitHub README using normal Markdown image syntax.
 
 For a page with actual **Play / Pause controls next to each waveform**, use [preview.html](preview.html) as a local webpage or publish it using GitHub Pages. GitHub's repository view of an HTML file is not the same as hosting it on GitHub Pages.
