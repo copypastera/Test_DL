@@ -4,6 +4,16 @@ A small, reproducible listening example inspired by [Audiomentations](https://gi
 
 > **Note:** This is a sample README section, **not** an official Audiomentations example or a pull request. The audio below is synthetic speech generated for this demo, with Gaussian noise added to the augmented version.
 
+## Table of contents
+
+- [Listen and compare](#listen-and-compare)
+  - [Original audio](#original-audio)
+  - [Augmented audio — Gaussian noise](#augmented-audio--gaussian-noise)
+  - [Why offer both WAV and MP4?](#why-offer-both-wav-and-mp4)
+- [Reproduce a similar augmentation](#reproduce-a-similar-augmentation)
+- [Repository layout](#repository-layout)
+- [References](#references)
+
 ## Listen and compare
 
 | Original audio | Augmented audio — Gaussian noise |
